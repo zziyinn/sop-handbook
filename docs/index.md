@@ -26,33 +26,29 @@ features:
     title: 第三章：配送操作
     details: In Transit监控、成功送达标准、POD要求、配送失败返仓操作规范。
     link: /chapter-3
-  - icon: ❌
-    title: 第四章：配送失败管理
-    details: 231/232/211状态体系、完整决策树、再派逻辑与升级处理路径。
+  - icon: ⚠️
+    title: 第四章：问题件处理
+    details: 错区件、错误地址、破损件、断更件等配送前异常，以及231/232/211配送失败的完整处置逻辑。
     link: /chapter-4
   - icon: 🏭
     title: 第五章：库存管理（213）
     details: 入库触发条件、分类标准、"禁止分拣"标签规范、时效管理。
     link: /chapter-5
-  - icon: ⚠️
-    title: 第六章：异常件管理
-    details: 错区件、错误地址、破损件、断更件、丢失件的识别与处置规范。
-    link: /chapter-6
   - icon: 🔄
-    title: 第七章：RTS退件流程
+    title: 第六章：RTS退件流程
     details: RTS适用条件、优先级原则、233→234→230完整操作流程与标签规范。
-    link: /chapter-7
+    link: /chapter-6
   - icon: 📬
-    title: 第八章：二次配送流程
+    title: 第七章：二次配送流程
     details: Incident Management系统操作、新单号管理、二配与RTS决策对比。
-    link: /chapter-8
+    link: /chapter-7
   - icon: 📸
-    title: 第九章：质量管理
+    title: 第八章：质量管理
     details: POD法律意义、合格标准、自查与QC抽查机制、四项核心KPI。
-    link: /chapter-9
+    link: /chapter-8
   - icon: 📋
-    title: 第十章：实操案例
+    title: 第九章：实操案例
     details: 15个真实运营场景，覆盖正常配送、异常件、RTS、二配全流程。
-    link: /chapter-10
+    link: /chapter-9
 ---
 
