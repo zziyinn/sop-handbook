@@ -1,0 +1,32 @@
+/* Hide default locale dropdown */
+.VPNavBarTranslations:not(.lang-toggle),
+.VPNavScreenTranslations {
+  display: none !important;
+}
+
+/* Keep toggle in the same position as the original language control */
+@media (min-width: 1280px) {
+  .VPNavBar .content-body > .search {
+    order: 1;
+  }
+
+  .VPNavBar .content-body > .menu {
+    order: 2;
+  }
+
+  .VPNavBar .content-body > .lang-toggle {
+    order: 3;
+  }
+
+  .VPNavBar .content-body > .appearance {
+    order: 4;
+  }
+
+  .VPNavBar .content-body > .social-links {
+    order: 5;
+  }
+
+  .VPNavBar .content-body > .extra {
+    order: 6;
+  }
+}
