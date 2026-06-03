@@ -47,7 +47,7 @@ features:
     details: Incident Management系统操作、新单号管理、二配与RTS决策对比。
     link: /chapter-8
   - icon: 📸
-    title: 第九章：POD与质量管理
+    title: 第九章：质量管理
     details: POD法律意义、合格标准、自查与QC抽查机制、四项核心KPI。
     link: /chapter-9
   - icon: 📋

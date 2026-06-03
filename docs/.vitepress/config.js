@@ -43,7 +43,7 @@ export default defineConfig({
           { text: "第六章　异常件管理", link: "/chapter-6" },
           { text: "第七章　RTS退件流程", link: "/chapter-7" },
           { text: "第八章　二次配送流程", link: "/chapter-8" },
-          { text: "第九章　POD与质量管理", link: "/chapter-9" },
+          { text: "第九章　质量管理", link: "/chapter-9" },
           { text: "第十章　实操案例", link: "/chapter-10" },
         ],
       },
