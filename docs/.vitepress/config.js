@@ -89,6 +89,11 @@ export default defineConfig({
 
     lastUpdated: {
       text: "最后更新",
+      formatOptions: {
+        year: "2-digit",
+        month: "numeric",
+        day: "numeric",
+      },
     },
 
     returnToTopLabel: "返回顶部",
