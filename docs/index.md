@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "末端仓运营培训手册"
   text: "Last Mile Warehouse Operations"
-  tagline: "新员工标准培训材料 · 内部保密文件 · Version 1.0"
+  tagline: ""
   actions:
     - theme: brand
       text: 开始阅读 →
@@ -56,10 +56,3 @@ features:
     link: /chapter-10
 ---
 
----
-
-> **文件属性：** 内部培训资料 · 仅供授权员工使用 · 禁止对外传阅
->
-> **适用范围：** 所有末端配送仓新入职员工
->
-> **核心目标：** 确保每一票包裹到达三个最终结果之一 — **203 送达** · **228 二配送达** · **230 退件完成**
