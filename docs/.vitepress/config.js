@@ -8,7 +8,7 @@ export default defineConfig({
   base,
   lang: "zh-CN",
   title: "末端仓运营培训手册",
-  description: "新员工培训内部资料 · 内部保密文件",
+  description: "员工标准培训材料 · 内部保密文件",
 
   themeConfig: {
     siteTitle: "末端仓运营手册",
